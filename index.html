@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpsMetricKit — Financial & Operations Spreadsheet Templates</title>
+  <meta name="description" content="Automated Excel and Google Sheets templates for freelancers, agencies, and e-commerce founders." />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --border: #232e47;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-hover: #4f46e5;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(11, 15, 25, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 20px; font-weight: 800; letter-spacing: -0.5px; color: #fff; text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: #fff; }
+    .hero { text-align: center; padding: 84px 0 64px; }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(99, 102, 241, 0.14);
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      color: #a5b4fc;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.15;
+      letter-spacing: -1px;
+      max-width: 780px;
+      margin: 0 auto 20px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 620px;
+      margin: 0 auto 32px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .section { padding: 64px 0; border-top: 1px solid var(--border); }
+    .section-title { font-size: 28px; margin-bottom: 10px; letter-spacing: -0.5px; }
+    .section-sub { color: var(--muted); margin-bottom: 36px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-tag {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .card h3 { font-size: 20px; margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+    .features { list-style: none; margin-bottom: 24px; font-size: 14px; color: #cbd5e1; }
+    .features li { margin-bottom: 8px; padding-left: 18px; position: relative; }
+    .features li::before { content: "✓"; color: var(--green); position: absolute; left: 0; font-weight: bold; }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .price { font-size: 26px; font-weight: 800; }
+    .price span { font-size: 13px; color: var(--muted); font-weight: 400; }
+    .policy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .policy-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .policy-box h3 { font-size: 17px; margin-bottom: 10px; color: #fff; }
+    .policy-box p { font-size: 14px; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    footer a { color: #a5b4fc; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#">OpsMetric<span>Kit</span></a>
+      <div class="nav-links">
+        <a href="#products">Templates</a>
+        <a href="#policies">Policies</a>
+        <a href="#contact">Support</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="badge">Excel (.xlsx) &amp; Google Sheets • Instant Digital Download</div>
+      <h1>Plug-and-Play Financial Systems for Solo Founders &amp; Small Teams</h1>
+      <p>Skip complex accounting software. Track cash flow, SKU profit margins, tax reserves, and 12-month runway in clean, formula-verified spreadsheets.</p>
+      <a class="btn" href="#products">Browse Templates</a>
+    </section>
+
+    <section id="products" class="section container">
+      <h2 class="section-title">Digital Template Catalog</h2>
+      <p class="section-sub">One-time purchase. Includes clean master file, sample-data workbook, and PDF setup guide.</p>
+
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-tag">Freelancers &amp; Agencies</div>
+            <h3>Cash Flow &amp; Tax Reserve OS</h3>
+            <p>Automated 12-month income, expense, invoice tracking, and quarterly tax estimator built for independent operators.</p>
+            <ul class="features">
+              <li>Automated monthly P&amp;L dashboard</li>
+              <li>Invoice aging &amp; overdue payment alerts</li>
+              <li>Custom tax-reserve percentage calculator</li>
+              <li>Compatible with Excel 2021+ &amp; Google Sheets</li>
+            </ul>
+          </div>
+          <div class="price-row">
+            <div class="price">$19 <span>USD</span></div>
+            <a class="btn" href="mailto:support@opsmetrickit.com?subject=Order%20Inquiry%20-%20Cash%20Flow%20OS">Get Template</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-tag">E-Commerce &amp; DTC</div>
+            <h3>Unit Economics &amp; Profit Calculator</h3>
+            <p>Know your true net margin per SKU after COGS, platform fees, shipping, refunds, and paid ad spend.</p>
+            <ul class="features">
+              <li>Up to 250 SKU profit margin tracker</li>
+              <li>Break-even ROAS &amp; CPA simulator</li>
+              <li>Scenario sensitivity table (price vs. ad cost)</li>
+              <li>Step-by-step PDF quickstart manual</li>
+            </ul>
+          </div>
+          <div class="price-row">
+            <div class="price">$19 <span>USD</span></div>
+            <a class="btn" href="mailto:support@opsmetrickit.com?subject=Order%20Inquiry%20-%20Unit%20Economics">Get Template</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-tag">Founders &amp; Startups</div>
+            <h3>12-Month Runway &amp; Burn Forecaster</h3>
+            <p>Model hiring plans, recurring revenue growth, and cash-zero dates with best, base, and worst-case tabs.</p>
+            <ul class="features">
+              <li>Automated net burn &amp; runway calculation</li>
+              <li>3-scenario sensitivity dashboard</li>
+              <li>Investor-ready executive summary sheet</li>
+              <li>Zero macros — 100% transparent formulas</li>
+            </ul>
+          </div>
+          <div class="price-row">
+            <div class="price">$24 <span>USD</span></div>
+            <a class="btn" href="mailto:support@opsmetrickit.com?subject=Order%20Inquiry%20-%20Runway%20Forecaster">Get Template</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="policies" class="section container">
+      <h2 class="section-title">Terms, Delivery &amp; Refund Policy</h2>
+      <p class="section-sub">Clear, transparent policies for all digital downloads purchased from OpsMetricKit.</p>
+      <div class="policy-grid">
+        <div class="policy-box">
+          <h3>Instant Digital Delivery</h3>
+          <p>All products are downloadable digital files (.xlsx and .pdf). No physical items are shipped. Upon completed checkout via our payment processor, your download link is delivered immediately on screen and via email.</p>
+        </div>
+        <div class="policy-box">
+          <h3>14-Day Refund Policy</h3>
+          <p>If a template contains a formula error we cannot resolve or does not match its description, email us within 14 days of purchase with your order ID for a full refund or free replacement.</p>
+        </div>
+        <div class="policy-box">
+          <h3>License &amp; Terms of Use</h3>
+          <p>Each purchase grants a single-business, non-transferable license for internal operational use. Reselling, redistributing, or republishing the underlying templates as your own product is prohibited.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="policy-box" style="text-align:center; padding: 36px;">
+        <h3>Customer Support &amp; Custom Requests</h3>
+        <p style="margin: 10px 0 18px;">Questions about Excel/Google Sheets compatibility or existing orders? We reply within 24 business hours.</p>
+        <a class="btn" href="mailto:support@opsmetrickit.com">support@opsmetrickit.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 OpsMetricKit. All rights reserved. • Contact: <a href="mailto:support@opsmetrickit.com">support@opsmetrickit.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
