@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+html_code = """<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -184,7 +184,7 @@
           </div>
           <div class="price-row">
             <div class="price">$19 <span>USD</span></div>
-            <a class="btn" href="mailto:support@opsmetrickit.com?subject=Order%20Inquiry%20-%20Cash%20Flow%20OS">Get Template</a>
+            <a class="btn" href="https://aerishvstudio.gumroad.com/l/iqyhwc" target="_blank" rel="noopener">Get Template</a>
           </div>
         </div>
 
@@ -261,3 +261,10 @@
   </footer>
 </body>
 </html>
+"""
+
+with open("index.html", "w", encoding="utf-8") as f:
+    f.write(html_code)
+
+assert "https://aerishvstudio.gumroad.com/l/iqyhwc" in html_code
+print("Generated index.html successfully, size:", len(html_code))
