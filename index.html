@@ -1,4 +1,4 @@
-html_code = """<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -202,7 +202,7 @@ html_code = """<!DOCTYPE html>
           </div>
           <div class="price-row">
             <div class="price">$19 <span>USD</span></div>
-            <a class="btn" href="mailto:support@opsmetrickit.com?subject=Order%20Inquiry%20-%20Unit%20Economics">Get Template</a>
+            <a class="btn" href="mailto:support@opsmetrickit.com?subject=Order%20Inquiry%20-%20Unit%20Economics">Ask about availability</a>
           </div>
         </div>
 
@@ -220,7 +220,7 @@ html_code = """<!DOCTYPE html>
           </div>
           <div class="price-row">
             <div class="price">$24 <span>USD</span></div>
-            <a class="btn" href="mailto:support@opsmetrickit.com?subject=Order%20Inquiry%20-%20Runway%20Forecaster">Get Template</a>
+            <a class="btn" href="mailto:support@opsmetrickit.com?subject=Order%20Inquiry%20-%20Runway%20Forecaster">Ask about availability</a>
           </div>
         </div>
       </div>
@@ -261,10 +261,3 @@ html_code = """<!DOCTYPE html>
   </footer>
 </body>
 </html>
-"""
-
-with open("index.html", "w", encoding="utf-8") as f:
-    f.write(html_code)
-
-assert "https://aerishvstudio.gumroad.com/l/iqyhwc" in html_code
-print("Generated index.html successfully, size:", len(html_code))
